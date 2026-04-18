@@ -1,0 +1,17 @@
+companiesAPI/
+│
+├── api/
+│   ├── migrations/
+│   ├── models.py
+│   ├── serializers.py
+│   ├── views.py
+│   ├── urls.py
+│
+├── companiesAPI/
+│   ├── settings.py
+│   ├── urls.py
+│
+├── manage.py
+├── requirements.txt
+├── README.md
+├── .gitignore
